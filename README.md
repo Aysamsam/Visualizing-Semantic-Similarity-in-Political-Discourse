@@ -128,4 +128,4 @@ A Word Embedding Analysis. [Journal/Conference]. [DOI]
 
 ## License
 
-[Specify your license here, e.g. MIT, CC BY 4.0]
+ CC BY 4.0
