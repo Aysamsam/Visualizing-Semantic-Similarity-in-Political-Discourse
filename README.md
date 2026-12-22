@@ -1,5 +1,7 @@
 # Rhetorical Shift in Trump Campaign Speeches (2016 vs. 2024): A Word Embedding Analysis
 
+> Note: This repository contains the original course-project version of the analysis (Word2Vec, CBOW, vector size 100, window 5, k = 10). The preprint reports a different configuration (Skip-gram, vector size 200, window 3, K = 6 for 2016 and K = 8 for 2024), which is not included here.
+
 ## Project Overview
 
 This repository contains all data, code, and pre-trained models used to analyse thematic and semantic shifts in Donald Trump's campaign speeches between the 2016 and 2024 presidential election cycles. The analysis employs Word2Vec word embeddings, t-SNE dimensionality reduction, k-means clustering, and semantic similarity networks to identify changes in rhetorical framing across the two campaigns.
